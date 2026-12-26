@@ -1,0 +1,6 @@
+{
+  "name": "مستشار الميزانية — قاعدة 50/30/20",
+  "description": "مستشار مالي ذكي لتنظيم الراتب الشهري والمصاريف ومقارنتها بقاعدة 50/30/20 مع تحليل الفجوات وتوصيات عملية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
